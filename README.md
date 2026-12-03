@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0013-roman-to-integer) |
 | [0231-power-of-two](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0367-valid-perfect-square) |
 ## Binary Search
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0013-roman-to-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -34,4 +36,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
