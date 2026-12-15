@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0035-search-insert-position) |
 | [0367-valid-perfect-square](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0367-valid-perfect-square) |
 ## Array
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0027-remove-element) |
+| [0033-search-in-rotated-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0088-merge-sorted-array) |
 ## Hash Table
