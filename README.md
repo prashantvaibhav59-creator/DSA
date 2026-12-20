@@ -40,12 +40,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0088-merge-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2104-sum-of-subarray-ranges) |
+| [2295-replace-elements-in-an-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0013-roman-to-integer) |
+| [2295-replace-elements-in-an-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -117,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
