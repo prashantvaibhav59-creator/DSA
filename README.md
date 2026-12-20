@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0088-merge-sorted-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -105,4 +106,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0069-sqrtx) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
