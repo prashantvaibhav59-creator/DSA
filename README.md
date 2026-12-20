@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0088-merge-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Hash Table
 |  |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3110-score-of-a-string](https://github.com/prashantvaibhav59-creator/DSA/tree/master/3110-score-of-a-string) |
 ## Divide and Conquer
 |  |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0088-merge-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
