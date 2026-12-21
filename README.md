@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0013-roman-to-integer) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3110-score-of-a-string](https://github.com/prashantvaibhav59-creator/DSA/tree/master/3110-score-of-a-string) |
 ## Divide and Conquer
 |  |
@@ -123,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2295-replace-elements-in-an-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 <!---LeetCode Topics End-->
