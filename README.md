@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0029-divide-two-integers) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0002-add-two-numbers) |
 | [0231-power-of-two](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0231-power-of-two) |
 ## String
 |  |
@@ -128,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
