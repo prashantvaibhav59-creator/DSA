@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0013-roman-to-integer) |
 | [2295-replace-elements-in-an-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prashantvaibhav59-creator/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3110-score-of-a-string](https://github.com/prashantvaibhav59-creator/DSA/tree/master/3110-score-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prashantvaibhav59-creator/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0088-merge-sorted-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prashantvaibhav59-creator/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
 |  |
 | ------- |
@@ -110,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0011-container-with-most-water) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prashantvaibhav59-creator/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Newton's Method
 |  |
 | ------- |
@@ -134,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0002-add-two-numbers) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/prashantvaibhav59-creator/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
