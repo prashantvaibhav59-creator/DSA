@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0367-valid-perfect-square](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0367-valid-perfect-square) |
 ## Array
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/prashantvaibhav59-creator/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/prashantvaibhav59-creator/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
